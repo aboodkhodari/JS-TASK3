@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+  <div class="app">
+    <header>
+      <h1>💰 Expense Tracker</h1>
+      <p>Track your daily expenses easily</p>
+    </header>
+
+    <!-- Form Card -->
+    <section class="card">
+      <form id="expense-form" class="expense-form">
+        <input type="text" id="name" placeholder="Expense name" required />
+        <input type="number" id="amount" placeholder="Amount ($)" required />
+        <input type="date" id="date" required />
+        <input type="text" id="description" placeholder="Description (optional)" />
+        <button type="submit">Save Expense</button>
+      </form>
+    </section>
+
+    <!-- Search -->
+    <div class="search-box">
+      <input type="text" id="search" placeholder="🔍 Search expenses..." />
+    </div>
+
+    <!-- Table Card -->
+    <section class="card">
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Amount</th>
+            <th>Date</th>
+            <th>Description</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="expenses-body"></tbody>
+      </table>
+    </section>
+
+    <!-- Footer Info -->
+    <footer class="footer">
+      <div class="total">
+        Total: <span>$<span id="total-amount">0</span></span>
+      </div>
+
+      <div class="pagination">
+        <button id="prev">◀</button>
+        <span id="page-info">Page 1</span>
+        <button id="next">▶</button>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
